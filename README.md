@@ -13,6 +13,7 @@
 ![Status](https://img.shields.io/badge/STATUS-LAB_VALIDATED-2DD4BF?style=flat-square&labelColor=111B2B)
 ![Implementation](https://img.shields.io/badge/IMPLEMENTATION-PRIVATE-FBBF24?style=flat-square&labelColor=111B2B)
 ![Year](https://img.shields.io/badge/PROJECT-2026-94A3B8?style=flat-square&labelColor=111B2B)
+[![License: MIT](https://img.shields.io/badge/LICENSE-MIT-2DD4BF?style=flat-square&labelColor=111B2B)](LICENSE)
 
 **Cyber Shield Day 2026 · University of Babylon**
 
@@ -119,9 +120,11 @@ This repository is a public project overview, not an implementation or deploymen
 
 ## ⚖️ Rights & Responsible Use
 
-Copyright © 2026 MirageNet project author(s). All rights reserved.
+Copyright © 2026 MirageNet project author(s).
 
-No open-source license is granted for this documentation or the separate implementation. Applicable law and GitHub's Terms of Service continue to apply. The project is intended for authorized, isolated research and educational use with synthetic data.
+The public documentation in this repository is available under the [MIT License](LICENSE). The license does not extend to the separate private implementation, unpublished source code, or internal project materials.
+
+The project is intended for authorized, isolated research and educational use with synthetic data.
 
 ---
 
